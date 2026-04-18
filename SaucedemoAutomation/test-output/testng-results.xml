@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="16" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-18T23:51:33 IST" name="ShopBot - Saucedemo Automation Suite" finished-at="2026-04-18T23:52:41 IST" duration-ms="68438">
+    <groups>
+    </groups>
+    <test started-at="2026-04-18T23:51:33 IST" name="Login Tests" finished-at="2026-04-18T23:52:02 IST" duration-ms="29527">
+      <class name="com.shopbot.tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.LoginTest@6a78afa0]" started-at="2026-04-18T23:51:33 IST" name="setup" finished-at="2026-04-18T23:51:40 IST" duration-ms="6417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLoginScenarios_Samanvitha(java.lang.String,java.lang.String,boolean,java.lang.String)[pri:1, instance:com.shopbot.tests.LoginTest@6a78afa0]" started-at="2026-04-18T23:51:40 IST" name="testLoginScenarios_Samanvitha" data-provider="loginData" finished-at="2026-04-18T23:51:43 IST" duration-ms="2618" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginScenarios_Samanvitha -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.LoginTest@6a78afa0]" started-at="2026-04-18T23:51:43 IST" name="teardown" finished-at="2026-04-18T23:51:44 IST" duration-ms="1006" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.LoginTest@6a78afa0]" started-at="2026-04-18T23:51:44 IST" name="setup" finished-at="2026-04-18T23:51:48 IST" duration-ms="4207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLoginScenarios_Samanvitha(java.lang.String,java.lang.String,boolean,java.lang.String)[pri:1, instance:com.shopbot.tests.LoginTest@6a78afa0]" started-at="2026-04-18T23:51:48 IST" name="testLoginScenarios_Samanvitha" data-provider="loginData" finished-at="2026-04-18T23:51:49 IST" duration-ms="1664" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[locked_out_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Epic sadface: Sorry, this user has been locked out.]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginScenarios_Samanvitha -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.LoginTest@6a78afa0]" started-at="2026-04-18T23:51:49 IST" name="teardown" finished-at="2026-04-18T23:51:50 IST" duration-ms="793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.LoginTest@6a78afa0]" started-at="2026-04-18T23:51:50 IST" name="setup" finished-at="2026-04-18T23:51:53 IST" duration-ms="2866" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLoginScenarios_Samanvitha(java.lang.String,java.lang.String,boolean,java.lang.String)[pri:1, instance:com.shopbot.tests.LoginTest@6a78afa0]" started-at="2026-04-18T23:51:53 IST" name="testLoginScenarios_Samanvitha" data-provider="loginData" finished-at="2026-04-18T23:51:56 IST" duration-ms="2644" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Epic sadface: Username is required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginScenarios_Samanvitha -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.LoginTest@6a78afa0]" started-at="2026-04-18T23:51:56 IST" name="teardown" finished-at="2026-04-18T23:51:57 IST" duration-ms="784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.LoginTest@6a78afa0]" started-at="2026-04-18T23:51:57 IST" name="setup" finished-at="2026-04-18T23:52:00 IST" duration-ms="3691" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLoginScenarios_Samanvitha(java.lang.String,java.lang.String,boolean,java.lang.String)[pri:1, instance:com.shopbot.tests.LoginTest@6a78afa0]" started-at="2026-04-18T23:52:00 IST" name="testLoginScenarios_Samanvitha" data-provider="loginData" finished-at="2026-04-18T23:52:02 IST" duration-ms="1418" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[invalid_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Epic sadface: Username and password do not match any user in this service]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginScenarios_Samanvitha -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.LoginTest@6a78afa0]" started-at="2026-04-18T23:52:02 IST" name="teardown" finished-at="2026-04-18T23:52:02 IST" duration-ms="843" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.shopbot.tests.LoginTest -->
+    </test> <!-- Login Tests -->
+    <test started-at="2026-04-18T23:51:33 IST" name="Product Tests" finished-at="2026-04-18T23:52:04 IST" duration-ms="30980">
+      <class name="com.shopbot.tests.ProductTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.ProductTest@71e9ddb4]" started-at="2026-04-18T23:51:33 IST" name="setup" finished-at="2026-04-18T23:51:42 IST" duration-ms="8524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyProductListingAfterLogin()[pri:1, instance:com.shopbot.tests.ProductTest@71e9ddb4]" started-at="2026-04-18T23:51:42 IST" name="verifyProductListingAfterLogin" finished-at="2026-04-18T23:51:43 IST" duration-ms="1254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductListingAfterLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.ProductTest@71e9ddb4]" started-at="2026-04-18T23:51:43 IST" name="teardown" finished-at="2026-04-18T23:51:44 IST" duration-ms="705" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.ProductTest@71e9ddb4]" started-at="2026-04-18T23:51:44 IST" name="setup" finished-at="2026-04-18T23:51:47 IST" duration-ms="3149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifySortingByNameAZ()[pri:2, instance:com.shopbot.tests.ProductTest@71e9ddb4]" started-at="2026-04-18T23:51:47 IST" name="verifySortingByNameAZ" finished-at="2026-04-18T23:51:50 IST" duration-ms="2656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySortingByNameAZ -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.ProductTest@71e9ddb4]" started-at="2026-04-18T23:51:50 IST" name="teardown" finished-at="2026-04-18T23:51:51 IST" duration-ms="703" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.ProductTest@71e9ddb4]" started-at="2026-04-18T23:51:51 IST" name="setup" finished-at="2026-04-18T23:51:55 IST" duration-ms="4627" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifySortingByPriceLowToHigh()[pri:3, instance:com.shopbot.tests.ProductTest@71e9ddb4]" started-at="2026-04-18T23:51:55 IST" name="verifySortingByPriceLowToHigh" finished-at="2026-04-18T23:51:57 IST" duration-ms="1484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySortingByPriceLowToHigh -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.ProductTest@71e9ddb4]" started-at="2026-04-18T23:51:57 IST" name="teardown" finished-at="2026-04-18T23:51:57 IST" duration-ms="763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.ProductTest@71e9ddb4]" started-at="2026-04-18T23:51:57 IST" name="setup" finished-at="2026-04-18T23:52:02 IST" duration-ms="4319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAddToCartFromProductList()[pri:4, instance:com.shopbot.tests.ProductTest@71e9ddb4]" started-at="2026-04-18T23:52:02 IST" name="verifyAddToCartFromProductList" finished-at="2026-04-18T23:52:03 IST" duration-ms="1292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToCartFromProductList -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.ProductTest@71e9ddb4]" started-at="2026-04-18T23:52:03 IST" name="teardown" finished-at="2026-04-18T23:52:04 IST" duration-ms="935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.shopbot.tests.ProductTest -->
+    </test> <!-- Product Tests -->
+    <test started-at="2026-04-18T23:52:04 IST" name="Checkout Tests" finished-at="2026-04-18T23:52:13 IST" duration-ms="8878">
+      <class name="com.shopbot.tests.CheckoutTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.CheckoutTest@6aaceffd]" started-at="2026-04-18T23:52:04 IST" name="setup" finished-at="2026-04-18T23:52:08 IST" duration-ms="4322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCompleteCheckoutFlow()[pri:0, instance:com.shopbot.tests.CheckoutTest@6aaceffd]" started-at="2026-04-18T23:52:08 IST" name="verifyCompleteCheckoutFlow" finished-at="2026-04-18T23:52:12 IST" duration-ms="3567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCompleteCheckoutFlow -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.CheckoutTest@6aaceffd]" started-at="2026-04-18T23:52:12 IST" name="teardown" finished-at="2026-04-18T23:52:13 IST" duration-ms="985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.shopbot.tests.CheckoutTest -->
+    </test> <!-- Checkout Tests -->
+    <test started-at="2026-04-18T23:52:13 IST" name="Problem User Tests" finished-at="2026-04-18T23:52:30 IST" duration-ms="17227">
+      <class name="com.shopbot.tests.ProblemUserTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.ProblemUserTest@37883b97]" started-at="2026-04-18T23:52:13 IST" name="setup" finished-at="2026-04-18T23:52:17 IST" duration-ms="3951" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyProblemUserCanLogin()[pri:1, instance:com.shopbot.tests.ProblemUserTest@37883b97]" started-at="2026-04-18T23:52:17 IST" name="verifyProblemUserCanLogin" finished-at="2026-04-18T23:52:18 IST" duration-ms="1167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProblemUserCanLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.ProblemUserTest@37883b97]" started-at="2026-04-18T23:52:18 IST" name="teardown" finished-at="2026-04-18T23:52:19 IST" duration-ms="900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.ProblemUserTest@37883b97]" started-at="2026-04-18T23:52:19 IST" name="setup" finished-at="2026-04-18T23:52:22 IST" duration-ms="2770" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyBrokenImagesForProblemUser()[pri:2, instance:com.shopbot.tests.ProblemUserTest@37883b97]" started-at="2026-04-18T23:52:22 IST" name="verifyBrokenImagesForProblemUser" finished-at="2026-04-18T23:52:25 IST" duration-ms="2601" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBrokenImagesForProblemUser -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.ProblemUserTest@37883b97]" started-at="2026-04-18T23:52:25 IST" name="teardown" finished-at="2026-04-18T23:52:25 IST" duration-ms="836" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.ProblemUserTest@37883b97]" started-at="2026-04-18T23:52:25 IST" name="setup" finished-at="2026-04-18T23:52:28 IST" duration-ms="2836" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAddToCartBehaviorForProblemUser()[pri:3, instance:com.shopbot.tests.ProblemUserTest@37883b97]" started-at="2026-04-18T23:52:28 IST" name="verifyAddToCartBehaviorForProblemUser" finished-at="2026-04-18T23:52:30 IST" duration-ms="1407" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToCartBehaviorForProblemUser -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.ProblemUserTest@37883b97]" started-at="2026-04-18T23:52:30 IST" name="teardown" finished-at="2026-04-18T23:52:30 IST" duration-ms="738" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.shopbot.tests.ProblemUserTest -->
+    </test> <!-- Problem User Tests -->
+    <test started-at="2026-04-18T23:52:04 IST" name="Cart Tests" finished-at="2026-04-18T23:52:41 IST" duration-ms="37834">
+      <class name="com.shopbot.tests.CartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.CartTest@1757cd72]" started-at="2026-04-18T23:52:04 IST" name="setup" finished-at="2026-04-18T23:52:08 IST" duration-ms="4089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAddOneProductToCart()[pri:1, instance:com.shopbot.tests.CartTest@1757cd72]" started-at="2026-04-18T23:52:08 IST" name="verifyAddOneProductToCart" finished-at="2026-04-18T23:52:11 IST" duration-ms="3335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddOneProductToCart -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.CartTest@1757cd72]" started-at="2026-04-18T23:52:11 IST" name="teardown" finished-at="2026-04-18T23:52:12 IST" duration-ms="765" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.CartTest@1757cd72]" started-at="2026-04-18T23:52:12 IST" name="setup" finished-at="2026-04-18T23:52:15 IST" duration-ms="3627" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAddTwoProductsToCart()[pri:2, instance:com.shopbot.tests.CartTest@1757cd72]" started-at="2026-04-18T23:52:15 IST" name="verifyAddTwoProductsToCart" finished-at="2026-04-18T23:52:19 IST" duration-ms="3473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddTwoProductsToCart -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.CartTest@1757cd72]" started-at="2026-04-18T23:52:19 IST" name="teardown" finished-at="2026-04-18T23:52:20 IST" duration-ms="797" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.CartTest@1757cd72]" started-at="2026-04-18T23:52:20 IST" name="setup" finished-at="2026-04-18T23:52:24 IST" duration-ms="4115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRemoveProductFromCart()[pri:3, instance:com.shopbot.tests.CartTest@1757cd72]" started-at="2026-04-18T23:52:24 IST" name="verifyRemoveProductFromCart" finished-at="2026-04-18T23:52:36 IST" duration-ms="12502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRemoveProductFromCart -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.CartTest@1757cd72]" started-at="2026-04-18T23:52:36 IST" name="teardown" finished-at="2026-04-18T23:52:37 IST" duration-ms="656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopbot.tests.CartTest@1757cd72]" started-at="2026-04-18T23:52:37 IST" name="setup" finished-at="2026-04-18T23:52:39 IST" duration-ms="2502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCartPersistsAfterNavigation()[pri:4, instance:com.shopbot.tests.CartTest@1757cd72]" started-at="2026-04-18T23:52:39 IST" name="verifyCartPersistsAfterNavigation" finished-at="2026-04-18T23:52:41 IST" duration-ms="1412" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartPersistsAfterNavigation -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.shopbot.tests.CartTest@1757cd72]" started-at="2026-04-18T23:52:41 IST" name="teardown" finished-at="2026-04-18T23:52:41 IST" duration-ms="518" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.shopbot.tests.CartTest -->
+    </test> <!-- Cart Tests -->
+  </suite> <!-- ShopBot - Saucedemo Automation Suite -->
+</testng-results>
